@@ -1,0 +1,5 @@
+MANIFEST_VERSION = openstlinux-6.6-yocto-scarthgap-mpu-v24.11.06
+KERNEL_DT = ./DeviceTree/stm32mp17f-dk2-blinky/kernel
+OPTEE_DT = ./DeviceTree/stm32mp17f-dk2-blinky/optee-os
+UBOOT_DT = ./DeviceTree/stm32mp17f-dk2-blinky/u-boot
+TFA_DT = ./DeviceTree/stm32mp17f-dk2-blinky/tf-a

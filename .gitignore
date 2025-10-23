@@ -1,0 +1,13 @@
+# STM32CubeIDE build artifacts
+Debug/
+Release/
+*.launch
+*.map
+*.elf
+*.bin
+*.hex
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
